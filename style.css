@@ -131,3 +131,5 @@ h2{font-size:32px;line-height:32px}
 
 .mono3d.has-gl .sculpt{display:none}.mono3d .gl{display:block;margin:0 auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+
+.panel{padding:0}.panel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.16,1,.3,1)}.case:hover .panel img{transform:scale(1.03)}
