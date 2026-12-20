@@ -113,7 +113,7 @@ main>section{position:relative;z-index:3;padding-inline:var(--m)}
 .bottom{height:64px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-top:1px solid #333;padding-right:200px}.bottom a{justify-self:end}
 @media(max-width:1023px){.two,.stat{grid-template-columns:200px 1fr}.bio{margin-left:0}.creds{max-width:42%}}
 @media(max-width:699px){:root{--m:9px}
-.bar{height:81px;grid-template-columns:1fr;grid-template-rows:1fr 1fr;justify-items:center;padding-top:6px}.clock,.badge,.creds{display:none}nav{width:100%;justify-content:space-between;gap:0}nav a{width:auto;padding:0 10px}
+.bar{height:81px;grid-template-columns:1fr;grid-template-rows:40px 40px;padding:0;align-items:stretch}.logo{display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:1.6px;border-bottom:1px solid var(--hair)}body.onink .logo{border-color:#333}.clock,.badge,.creds{display:none}nav{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:0}nav a{width:auto;height:40px;font-size:13px;letter-spacing:1.4px;border-radius:0}
 .hero{height:700px;padding-top:81px;display:flex;flex-direction:column;align-items:center}
 .vcard{position:static;order:-1;width:calc(100% + 0px);height:64px;flex-direction:row;align-items:center;border-radius:0;border-inline:0;border-top:0}.vcard img{width:48px;height:48px}.vcard .vr{flex:1;justify-content:flex-start;gap:8px}.vcard .vr:last-child{flex:none}.vcard .vr:last-child span:first-child{display:none}
 .intro{position:static;text-align:center;max-width:280px;margin-top:24px}
