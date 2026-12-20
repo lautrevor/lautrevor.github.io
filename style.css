@@ -70,3 +70,29 @@ section.dark,.dark section{background:var(--ob);color:#fff}
 footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px;background:var(--ob);color:#fff;font-size:10px;font-weight:600;letter-spacing:.109em;border-top:1px solid var(--sl)}
 footer a{color:#fff}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-bottom:110px}.hr{align-items:flex-start}.tag.r{text-align:left}.hc{order:-1}.sculpt{max-width:220px}.cards3,.cols,.skillgrid{grid-template-columns:1fr}.links{display:none}.bar{grid-template-columns:1fr auto}.feat{padding:20px}}
+/* Motion */
+.marq{overflow:hidden;background:var(--ob);color:#fff;border-block:1px solid var(--bk);padding:14px 0}
+.track{display:flex;gap:40px;width:max-content;animation:marq 38s linear infinite}
+.track span{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.109em;text-transform:uppercase;white-space:nowrap}
+.track span:nth-child(3n){color:var(--lime)}
+@keyframes marq{to{transform:translateX(-50%)}}
+.hc{perspective:900px}
+.sculpt{transform-style:preserve-3d;animation:sway 9s ease-in-out infinite;will-change:transform}
+@keyframes sway{0%,100%{transform:rotateY(-14deg) rotateX(3deg)}50%{transform:rotateY(14deg) rotateX(-3deg)}}
+.hc.tilt .sculpt{animation:none;transition:transform .15s ease-out}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w>i{display:inline-block;font-style:normal;transform:translateY(105%);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*60ms + 120ms)}
+@keyframes up{to{transform:none}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .tag,.js .hero .row,.js .hero p{animation:fade .8s ease both;animation-delay:.5s}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.pill,.outline,.float,.links2 a,.watch{transition:transform .2s ease,background .2s ease,color .2s ease}
+.pill:hover,.outline:hover,.float:hover,.links2 a:hover{transform:translateY(-2px)}
+.watch:hover{transform:rotate(-2deg) translateY(-4px)}
+.card{transition:transform .25s ease,background .25s ease}.card:hover{transform:translateY(-4px);background:var(--lime)}
+.scroll{animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+.badge::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ob);margin-right:8px;animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:.15}}
+@media(prefers-reduced-motion:reduce){.track,.sculpt,.scroll,.badge::before,.w>i,.js .tag,.js .hero .row,.js .hero p{animation:none!important}.w>i{transform:none}.js .rv{opacity:1;transform:none;transition:none}.pill:hover,.outline:hover,.float:hover,.links2 a:hover,.watch:hover,.card:hover{transform:none}}
