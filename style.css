@@ -136,3 +136,9 @@ h2{font-size:32px;line-height:32px}
 
 .panel{border:1px solid var(--hair)}.ogrid{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.ocard{display:flex;flex-direction:column;gap:12px}.ocard img{width:100%;height:auto;display:block;border:1px solid var(--ink);transition:transform .4s cubic-bezier(.16,1,.3,1)}.ocard:hover img{transform:translateY(-6px)}.ocard>span{display:flex;justify-content:space-between;gap:12px}
 @media(max-width:699px){.ogrid{grid-template-columns:1fr}}
+
+nav a.on::before{content:"["}nav a.on::after{content:"]"}
+footer.bottom{position:relative;z-index:3;background:var(--ink);color:var(--paper);padding-left:var(--m);border-top:1px solid #333}
+[data-page=about] .about{padding-top:76px}
+[data-page=contact]{background:var(--ink)}
+@media(max-width:699px){[data-page=about] .about{padding-top:101px}[data-page=contact] .contact{padding-top:82px}footer.bottom{padding-right:var(--m);padding-bottom:20px}[data-page=work] footer.bottom,[data-page=about] footer.bottom{padding-bottom:88px}}
