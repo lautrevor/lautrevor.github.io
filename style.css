@@ -164,3 +164,5 @@ footer.bottom{position:relative;z-index:3;background:var(--ink);color:var(--pape
 .note img{width:170px;height:170px;display:block}.note span{display:block;margin-top:8px;font:600 11px var(--mono);letter-spacing:1.2px;text-transform:uppercase;color:var(--hair)}
 .wall .empty{color:var(--hair)}
 @media(max-width:699px){.intro h1{font-size:32px}.pitch{margin-inline:auto}.cs{padding-top:101px}.skl{grid-template-columns:1fr}.note,.note img{width:150px}.note img{height:150px}.hero .mono3d{top:70%;width:min(48vw,210px)}}
+
+.panel img{object-position:top}
