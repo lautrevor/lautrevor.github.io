@@ -11,7 +11,7 @@ var ft=D.querySelector('footer.bottom');if(D.body.dataset.page!=='contact'){var 
 var g=D.getElementById('giant');function fit(){if(!g)return;if(innerWidth<700){g.style.fontSize='';return}g.style.fontSize='100px';var w=g.getBoundingClientRect().width,cw=g.parentNode.clientWidth;if(w)g.style.fontSize=(100*cw/w*.995)+'px'}
 if(D.fonts&&D.fonts.ready)D.fonts.ready.then(fit);fit();addEventListener('resize',fit);
 // fan
-var fan=D.getElementById('fan')||D.createElement('div'),P=[['Data analysis','471,046','Collision records, Transport Canada'],['Data pipeline','9 of 10','Years the volatility model beat its baseline'],['Machine learning','RMSE 1.38','Final grades, 0 to 20 scale'],['Code','GitHub','lautrevor / data-science-portfolio']];
+var fan=D.getElementById('fan')||D.createElement('div'),P=[['Data analysis','471,046','Collision records, Transport Canada'],['Hackathon','2 models','CashCan: MobileNetV2 vs YOLO11n-cls'],['Machine learning','RMSE 1.38','Final grades, 0 to 20 scale'],['Code','GitHub','lautrevor / data-science-portfolio']];
 for(var i=0;i<8;i++){var p=P[i%4],b=D.createElement('div');b.className='blade'+(i%2?' k':'');b.style.setProperty('--i',i);var h='<span>['+p[0]+']</span><b>'+p[1]+'</b><span>'+p[2]+'</span>';b.innerHTML='<div>'+h+'</div><div>'+h+'</div>';fan.appendChild(b)}
 // marquee duplicate
 var tr=D.getElementById('track');if(tr)tr.innerHTML+=tr.innerHTML;
