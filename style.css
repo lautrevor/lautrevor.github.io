@@ -181,3 +181,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .cstop .cscover{margin:0}.csside{display:flex;flex-direction:column;gap:28px}.csside>div>.rt{display:block;margin-bottom:10px}.csside .csp{font-size:17px}
 @media(max-width:899px){.cstop{grid-template-columns:1fr;gap:24px}}
 @media(max-width:699px){.panel{height:auto}}
+/* hero: every piece in its own grid cell, nothing absolutely stacked */
+.hero{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1.25fr) minmax(190px,1fr);grid-template-rows:1fr auto;column-gap:20px;row-gap:12px}
+.hero .intro{position:static;grid-column:1;grid-row:1;max-width:340px;align-self:start}
+.hero .creds{position:static;grid-column:3;grid-row:1;align-self:start;max-width:none}
+.hero .mono3d{position:static;transform:none;grid-column:2;grid-row:1/3;align-self:center;justify-self:center;width:min(100%,56vh,620px);top:auto;left:auto}
+.hero .vcard{position:static;grid-column:1;grid-row:2;align-self:end;justify-self:start;margin-left:9px}
+.hero .scroll{position:static;transform:none;grid-column:3;grid-row:2;align-self:end;justify-self:end;padding-right:200px;animation:none}
+.mono3d:focus{outline:none}.mono3d{-webkit-tap-highlight-color:transparent}
+@media(max-width:1023px){.hero{grid-template-columns:minmax(220px,1fr) minmax(0,1fr)}.hero .creds{grid-column:1;grid-row:2;align-items:flex-start;text-align:left;padding-right:0;align-self:end}.hero .mono3d{grid-column:2;grid-row:1/4}.hero .vcard{grid-row:3}.hero{grid-template-rows:auto 1fr auto}.hero .scroll{display:none}}
+@media(max-width:699px){.hero{position:relative!important;display:flex;flex-direction:column;align-items:center;height:auto;min-height:0;padding-bottom:40px;overflow:visible}
+.hero .intro{max-width:300px;margin-top:24px;text-align:center}.hero .mono3d{width:min(58vw,230px);margin:28px auto 0}.hero .vcard{margin-left:0;align-self:stretch}.hero .creds{display:none}}
+
+@media(max-width:699px){[data-page=work]:not(.past) .float{opacity:0;pointer-events:none}.float{transition:opacity .25s ease-out,background .25s ease-out,color .25s ease-out}}

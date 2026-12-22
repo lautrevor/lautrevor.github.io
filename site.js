@@ -1,4 +1,5 @@
 (function(){
+function past(){document.body.classList.toggle('past',scrollY>420)}addEventListener('scroll',past,{passive:true});past();
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches,D=document;
 var c=D.getElementById('clock');function tick(){try{c.textContent='VAN[BC] '+new Date().toLocaleTimeString('en-US',{timeZone:'America/Vancouver',hour:'numeric',minute:'2-digit'})}catch(e){}}tick();setInterval(tick,20000);
 if(window.Lenis&&!rm){var lenis=new Lenis({anchors:{offset:-(innerWidth<700?81:56)},autoRaf:true});window.__lenis=lenis}
