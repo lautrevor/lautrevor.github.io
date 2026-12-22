@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VFV volatility forecasting and data pipeline · Trevor Lau</title><meta name="description" content="Trevor Lau is a UBC data science student and Director, Data & Insights at CourseMonkey, who cleans data and builds automated pipelines."><meta property="og:title" content="Trevor Lau"><meta property="og:image" content="https://lautrevor.github.io/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23080707'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-size='16' text-anchor='middle' fill='%2389cff0'%3ETL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="work" class=""><script>document.documentElement.classList.add('js')</script>
+<div id="dot" aria-hidden="true"></div>
+<header class="bar"><a class="logo" href="index.html">[Trevor Lau]</a>
+<nav><a href="index.html" class="on">Work ©</a><a href="about.html">About</a><a href="contact.html">Reach out</a></nav>
+<span class="clock"><span id="clock">VAN[BC]</span><i></i></span></header>
+<a class="float" href="contact.html"><img src="photo.jpg" alt="" width="48" height="48"><span>Say hello</span><b>↗</b></a>
+<main id="top"><section class="cs paper">
+<a class="micro back" href="index.html#work">← All work</a>
+<div class="shead"><h1 class="cst">VFV volatility forecasting and data pipeline</h1><span class="rt">Feb. 2026 to present</span></div>
+<div class="cstop"><img class="cscover" src="cover-signal.jpg" alt="Live dashboard for VFV volatility forecasting and data pipeline" width="1800" height="1000"><div class="csside"><div><span class="rt">Overview</span><p class="csp">I tested whether common price indicators predict next-day returns of VFV, an S&amp;P 500 index fund. They don't. The same features do forecast next-week volatility, so I built an automated pipeline and a live dashboard around that.</p></div><div><span class="rt">Stack</span><p class="micro">Python · SQL · DuckDB · pytest · GitHub Actions · Streamlit</p></div><div><span class="rt">Links</span><div class="cslinks"><a class="pillbtn" href="https://vfv-pipeline.streamlit.app/" target="_blank" rel="noopener">Live dashboard <span class="arr">↗</span></a><a class="pillbtn" href="https://github.com/lautrevor/data-science-portfolio/tree/main/project-2-vfv-vol-pipeline" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div></div></div></div>
+<div class="two"><div class="lab rt"><span>What I did and found</span></div><ul class="plain csl"><li>Next-day returns: no real gain over a naive baseline. I published that result anyway</li><li>Next-week volatility: about 14% lower error than the baseline, beating it in 9 of 10 walk-forward years</li><li>Built incremental daily ingestion from Yahoo Finance into a DuckDB warehouse with raw, clean and feature layers in SQL</li><li>Added data quality checks and a pytest suite, including a test that no feature uses future data</li><li>Scheduled a daily GitHub Actions run and built a Streamlit dashboard showing live forecasts and pipeline health</li></ul></div>
+<a class="next" href="p-cidre.html"><span class="micro">Next project</span><span class="rt">Cidre <span class="arr">↗</span></span></a>
+</section></main>
+<footer class="bottom micro"><span>TL 2026©</span><span>Richmond, BC</span><a href="#top">Back to top ↑</a></footer>
+<script src="lenis.min.js"></script><script src="site.js"></script></body></html>
