@@ -1,5 +1,5 @@
 (function(){
-var facts=["I speak English, Cantonese and Mandarin.","My Chinese name is 劉俊邦.","I was born in Hong Kong.","Off the keyboard: gym, golf and swimming.","Yes, I still play Pokémon GO.","I think in English, but use Canto at home.","I am into personal finance and investing.","I helped build CourseMonkey. It is live!"],i=0;
+var facts=["I speak English, Cantonese and Mandarin.","My Chinese name is 劉俊邦.","I was born in Hong Kong.","Off the keyboard: gym, golf and swimming.","Yes, I still play Pokémon GO.","I think in English, but use Canto at home.","I am into personal finance and investing.","I helped build CourseMonkey. It's live."],i=0;
 var b=document.getElementById('fact-btn'),f=document.getElementById('fact');
 if(b)b.addEventListener('click',function(){f.textContent=facts[i++%facts.length]});
 var form=document.getElementById('gbform');if(!form)return;
